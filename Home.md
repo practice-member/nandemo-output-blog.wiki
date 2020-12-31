@@ -47,6 +47,17 @@ docker-compose up -d
 docker ps -a
 ```
 
+* 以下のコマンドを実行し、起動したコンテナ内へ入ります
+```
+docker exec -it hugo /bin/bash
+```
+
+* コンテナ内で以下のコマンドを実行しローカルサーバーを起動してください (-D はドラフトも表示するオプション)
+```
+hugo server -D --bind="0.0.0.0"
+```
+* 以下のURLへアクセスし表示を確認してください  
+http://localhost:1313/nandemo-output-blog/
 
 
 
@@ -60,7 +71,7 @@ docker ps -a
 docker-compose up -d
 ```
 
-* 以下のコマンドを実行し、起動したコンテナ内へ入ります
+* コンテナ内に入っていない場合は以下のコマンドを実行し、起動したコンテナ内へ入ります
 ```
 docker exec -it hugo /bin/bash
 ```
