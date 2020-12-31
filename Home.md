@@ -31,7 +31,7 @@ hugo new content/blog/ファイル名.md
 * image: へ使用するサムネイル画像へのパスを記載する
 * meta description: へ簡潔に記事の説明を記載する
 * categories: と tags: へ適切なワードを記載する
-* feature記事の場合は、 type: を"featured"へ編集する
+* feature記事の場合は、 type: を"featured"へ編集する(通常はデフォルトの"post"でOK)
 * 最下部の「---」の下から記事を書き始める
 
 
@@ -50,5 +50,5 @@ http://localhost:1313/nandemo-output-blog/
 hugo
 ```
 
-* リモートレポジトリへ差分をコミットし、以下のURLから表示を確認する
+* リモートレポジトリへ差分をコミットし、以下のURLから表示を確認する  
 https://practice-member.github.io/nandemo-output-blog/  
