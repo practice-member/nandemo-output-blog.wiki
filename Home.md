@@ -2,7 +2,7 @@
 
 #### Hugoを起動する 
 
-* クローンしたディレクトリ内へCDコマンドで移動し、以下のコマンドを実行する 
+* クローンしたディレクトリへCDコマンドで移動し、以下のコマンドを実行する 
 ```
 docker-compose build --no-cache
 docker-compose up -d
