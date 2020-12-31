@@ -6,7 +6,7 @@ windows Proの場合
 https://qiita.com/ksh-fthr/items/6b1242c010fac7395a45  
 記事内のHyper-Vのインストールは「3.[設定] で Hyper-V ロールを有効にする」で行ってください。  
 
-Windows Homeの場合  
+Windows Homeの場合(下記方法は動作未確認 2020-12-31時点)   
 https://qiita.com/nakazawaken1/items/2646e0dac287952c3fd3  
 
 
