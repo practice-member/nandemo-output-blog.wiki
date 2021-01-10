@@ -122,7 +122,9 @@ hugo server --bind="0.0.0.0"
 http://localhost:1313/nandemo-output-blog/
 
 #### マージリクエストを提出する
-
-* 「Kawaken555」宛にマージリクエストを作成する
-
+* Githubの当レポジトリページを開き、pull requestタブをクリックする
+* 「New pull request」ボタンを押下する。
+* 「Assignees」を「Kawaken555」とする。
+* 「Reviewers」を「Kawaken555」とする。
+* プルリクエストを提出する。
 * issueはKawaken555がcloseします。対応は必要ありません
