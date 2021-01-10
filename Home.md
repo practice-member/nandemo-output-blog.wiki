@@ -125,7 +125,8 @@ http://localhost:1313/nandemo-output-blog/
 * Githubの当レポジトリページを開き、pull requestタブをクリックする
 * 「New pull request」ボタンを押下する
 * 「compare」が自分の作成した記事ブランチであることを確認し、「Create pull request」を押下する
-* コメントを適宜追加する(コメントのないプルリクエストは現場ではありえないので、勉強のためつけます。簡単で大丈夫です)
+* コメントを適宜追加する  
+ (コメントのないプルリクエストは現場ではありえないので、勉強のためつけます。簡単で大丈夫です)
 * 「Assignees」を「Kawaken555」とする
 * 「Reviewers」を「Kawaken555」とする
 * プルリクエストを提出する
