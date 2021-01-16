@@ -101,6 +101,7 @@ hugo new content/blog/ファイル名.md
 * content/blogから担当の記事を開く
 * title: を適切なものに編集する
 * draft: をfalseへ書き換える
+* author: に自分のGithubアカウント名を記載する
 * image: へ使用するサムネイル画像へのパスを記載する
 * meta description: へ簡潔に記事の説明を記載する
 * categories: と tags: へ適切なワードを記載する
