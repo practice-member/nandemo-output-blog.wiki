@@ -65,6 +65,11 @@ http://localhost:1313/nandemo-output-blog/
 
 #### issueを開き、担当記事番号を確認する
 
+#### ボードへ自分のissueを追加する  
+
+* projectsタブを押下し「或いはバグでいっぱいのコード」プロジェクトを選ぶ
+* ToDoにある自分のissueをドラッグし、In progressへ移動させる  
+  ToDoにissueがない場合は、Add Cardから自分のissueを選択し、In progressへ移動させる
 
 #### Hugoを起動する 
 
@@ -132,3 +137,10 @@ http://localhost:1313/nandemo-output-blog/
 * プルリクエストを提出する
 * 勉強会グループのDMへ、プルリクエストを提出した旨を報告する。
 * issueはKawaken555がcloseします。対応は必要ありません
+
+
+#### ボードのissueをDoneへ移動させる
+
+* projectsタブを押下し「或いはバグでいっぱいのコード」プロジェクトを選ぶ
+* In progressにある自分のissueをドラッグし、Doneへ移動させる  
+
