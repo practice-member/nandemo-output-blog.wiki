@@ -68,8 +68,8 @@ http://localhost:1313/nandemo-output-blog/
 #### ボードへ自分のissueを追加する  
 
 * projectsタブを押下し「或いはバグでいっぱいのコード」プロジェクトを選ぶ
-* ToDoにある自分のissueをドラッグし、In progressへ移動させる  
-  ToDoにissueがない場合は、Add Cardから自分のissueを選択し、In progressへ移動させる
+* 「ToDo」にある自分のissueをドラッグし、「In progress」へ移動させる  
+  「ToDo」にissueがない場合は、「+ Add cards」から自分のissueを選択し、「In progress」へ移動させる
 
 #### Hugoを起動する 
 
@@ -142,5 +142,5 @@ http://localhost:1313/nandemo-output-blog/
 #### ボードのissueをDoneへ移動させる
 
 * projectsタブを押下し「或いはバグでいっぱいのコード」プロジェクトを選ぶ
-* In progressにある自分のissueをドラッグし、Doneへ移動させる  
+* 「In progress」にある自分のissueをドラッグし、「Done」へ移動させる  
 
