@@ -6,8 +6,8 @@ windows Proの場合
 https://qiita.com/ksh-fthr/items/6b1242c010fac7395a45  
 記事内のHyper-Vのインストールは「3.[設定] で Hyper-V ロールを有効にする」で行ってください。  
 
-Windows Homeの場合(下記方法は動作未確認 2020-12-31時点)   
-https://qiita.com/nakazawaken1/items/2646e0dac287952c3fd3  
+Windows Homeの場合     
+https://qiita.com/KoKeCross/items/a6365af2594a102a817b   
 
 
 #### ■Sourcetreeをインストールする  
@@ -90,7 +90,7 @@ docker exec -it hugo /bin/bash
 
 * なかった場合は以下のコマンドを実行し、記事を作成してください
 ```
-hugo new content/blog/ファイル名.md
+hugo new content/blog/post-n.md
 ```
 
 #### サムネイル用画像を用意する
