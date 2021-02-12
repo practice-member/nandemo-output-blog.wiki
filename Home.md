@@ -63,6 +63,8 @@ http://localhost:1313/nandemo-output-blog/
 
 ## 記事作成手順
 
+#### Kawaken555へissue作成を依頼する
+
 #### issueを開き、担当記事番号を確認する
 
 #### ボードへ自分のissueを追加する  
