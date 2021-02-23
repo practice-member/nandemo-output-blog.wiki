@@ -18,6 +18,10 @@ https://qiita.com/KoKeCross/items/a6365af2594a102a817b
 SourceTree インストールには Bitbucket アカウントが必要です。(インストール時のみ必要)  
 Bitbucket アカウントを持っていない人はコンサイズメールを使ってアカウント登録を行ってください。  
 
+#### ■Githubのアカウント作成を行う  
+https://qiita.com/okumurakengo/items/848f7177765cf25fcde0  
+ 
+
 
 #### ■Github のリポジトリから SourceTree を使ってプロジェクトを Clone する
 
